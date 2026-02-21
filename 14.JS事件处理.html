@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS 事件处理</title>
+    <style>
+        .send{
+            background-color: aqua;
+            margin-left: 130px;
+            margin-top: 10px;
+            width:100px;
+            height: 50px;
+        }
+      
+    </style>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <!-- onclick 点击事件 -->
+    <input  type="text" onfocus="focus_event()" onblur="blur_event()"   placeholder="请输入文字" style="margin-left: 120px;width: 280px;height: 30px;">
+    <br>
+    <button class="send" onclick="click_event()" >发送</button>
+    <button class="cancel">取消</button>
+    
+    <script>
+        // 点击事件
+        function click_event(){
+            alert("点击事件触发了!!!");
+        }
+
+        // 聚焦事件
+        function focus_event(){
+            console.log("获取焦点");
+        }
+
+        // 失去焦点事件
+        function blur_event(){
+            console.log("失去焦点")
+        }
+
+    </script>
+    
+</body>
+</html>

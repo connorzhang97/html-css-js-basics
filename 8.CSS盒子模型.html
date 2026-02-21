@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS 盒子模型</title>
+    <style>
+        /* 边框(border) 内边距(padding) 外边距(margin) */
+        /* 右边距(margin-right) 右内距(padding-right) */
+        .demo{
+            background-color: yellow;
+            display: inline-block;
+            border: 10px solid yellowgreen;
+            padding: 50px 20px 10px 50px;
+            margin: 20px;
+        }
+
+        .border-demo{
+            background-color: aqua;
+            width: 300px;
+            height: 200px;
+            border-style: solid dashed dotted double;
+            border-width: 15px;
+            border-color: brown;
+        }
+    </style>
+</head>
+<body>
+    <div class="demo">这是一段测试文本</div>
+    <div class="border-demo">这是一个边框示例</div>
+    <hr>
+</body>
+</html>

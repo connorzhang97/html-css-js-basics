@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="box1">这是一个ID选择器标签</div>
+    <div class="box2">这是一个类选择器标签</div>
+    <div>普通的div标签</div>
+
+    <button>点击按钮</button>
+    
+    <script>
+        var element_id = document.getElementById("box1");
+        console.log(element_id);
+
+        // getElementsByClassName返回的是一个数组，所以需要加一个索引值
+        var element_class = document.getElementsByClassName("box2")[0];
+        console.log(element_class)
+
+        // getElementsByTagName返回的是一个数组，所以需要加一个索引值
+        var element_tag = document.getElementsByTagName("div")[1]
+        console.log(element_tag)
+
+        // 修改元素的值
+        element_id.innerHTML ='<a href="#">跳转链接</a>';
+        element_class.innerText = '<a href="#">跳转链接</a>';
+
+        // 修改元素的属性
+        element_tag.style.color = "red";
+        element_tag.style.fontSize = "20px";
+
+        // DOM 属性绑定事件
+        var button_element = document.getElementsByTagName("button")[0];
+        console.log(button_element)
+        
+        // button_element.onclick = function(){
+        //     alert('DOM 属性 按键触发');
+        // }
+        
+        // 匿名函数
+        // button_element.addEventListener("click",function(){
+        //     alert("通过 addEventListener 触发按钮");
+        // })
+
+        // button_element.addEventListener("click",function(){
+        //     alert("通过 addEventListener 触发按钮");
+        // })
+        
+        button_element.addEventListener("click",click_event)
+        function click_event(){
+            alert("通过 addEventListener 触发按键")
+        }
+
+    </script>
+    
+</body>
+</html>
